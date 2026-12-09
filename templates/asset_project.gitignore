@@ -1,0 +1,21 @@
+# Generated files and local runtime state
+_launcher_cache/
+Output/
+logs/
+
+# Blender backups and temporary files
+*.blend1
+*.blend2
+*.blend@
+*.tmp
+*.download.tmp
+*.previous
+
+# Python
+__pycache__/
+*.py[cod]
+
+# Local machine configuration overrides
+.env
+.env.*
+!.env.example
